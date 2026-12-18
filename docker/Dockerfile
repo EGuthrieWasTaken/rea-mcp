@@ -10,7 +10,7 @@
 # ---- base: Node 24 on Debian bookworm, pinned by tag AND digest (DESIGN.md 9.2) -------------------
 # REA admits Node 24 only from 24.22.1 (DESIGN.md 2.1); this tag resolved to 24.22.3. The tag moves,
 # the digest does not; Dependabot (.github/dependabot.yml) proposes new digests, never a new major.
-FROM node:24-bookworm-slim@sha256:dc26ae92c9fb15cf6b1d63e20f0944b2efe0f115b20e00be48fb23fceb061c54 AS base
+FROM node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8 AS base
 # The Ghidra and JDK archives below are x86-64 builds, so any other platform is refused at once,
 # whatever the builder defaults to (build with --platform linux/amd64 on a non-amd64 host).
 RUN test "$(dpkg --print-architecture)" = "amd64" \
